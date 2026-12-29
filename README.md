@@ -1,6 +1,6 @@
 # Ahmed Sayed
 
-Software engineer and Odoo techno-functional developer at CDS Solutions. I live in Qalyub, Egypt.
+Software engineer and Odoo techno-functional developer at CDS Solutions. Cairo, Egypt.
 
 Most of my work is point of sale, integrations and moving companies to newer Odoo versions. It sits in private company repositories, so what you see here is side projects and things from college and ITI.
 

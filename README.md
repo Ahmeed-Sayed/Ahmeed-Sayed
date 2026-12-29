@@ -1,41 +1,19 @@
-# Hi, I'm Ahmed Sayed 👋
+# Ahmed Sayed
 
-**Odoo Developer & Software Engineer** based in Egypt 🇪🇬
+Odoo Techno-Functional Developer at CDS Solutions. I live in Qalyub, Egypt.
 
-I specialize in building enterprise ERP solutions with Odoo (v13+) and Python, focusing on custom module development, system integrations, and business process automation.
+Most of my work is point of sale, integrations and moving companies to newer Odoo versions. It sits in private company repositories, so what you see here is side projects and things from college and ITI.
 
----
+Before CDS I was an Odoo developer at Sera Group, from December 2024 to March 2026.
 
-### 🛠️ Tech Stack
+**Worth opening**
 
-**Odoo & Backend**
-![Odoo](https://img.shields.io/badge/Odoo-714B67?style=flat&logo=odoo&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+- [hr_bio_attendance](https://github.com/Ahmeed-Sayed/hr_bio_attendance): an Odoo 19 module that reads fingerprint devices over an API and turns the punches into attendance records.
+- [Restaurant ERP](https://github.com/Ahmeed-Sayed/Restuarant-ERP-Odoo): meals, ingredients, orders and customer feedback in Odoo.
+- [OSV](https://github.com/Ahmeed-Sayed/INKuisitor-Machine-Learning-Model): Offline Signature Verification, my graduation project with a team in 2021. It tells a real signature from a forged one.
+- [Ma'AKOOL](https://github.com/Ahmeed-Sayed/MaAKOOL-Client-Frontend): a fast food web app in React and Django, our ITI graduation project in 2023.
+- [Shoubra Surfer](https://github.com/Ahmeed-Sayed/Shoubra-Surfer-game---Processing3-): a small runner game I made in college.
 
-**Frontend**
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+**What I use**: Odoo, Python, PostgreSQL, JavaScript (OWL), and Django or React when the job needs them.
 
-**Tools**
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
-
----
-
-### 💼 Experience
-
-- **Odoo Developer** @ Sera Group *(Dec 2024 - Present)*
-- **Software Engineer** @ InstaCódigo, Dubai *(Mar 2024 - Aug 2024)*
-
----
-
-### 📫 Connect
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-D4654A?style=for-the-badge&logo=firefox&logoColor=white)](https://ahmeed-sayed.github.io/ahmed-sayed-portfolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmeedsayed/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahmeedsayed01@gmail.com)
-
+[LinkedIn](https://www.linkedin.com/in/ahmeedsayed/) | [ahmeedsayed01@gmail.com](mailto:ahmeedsayed01@gmail.com)

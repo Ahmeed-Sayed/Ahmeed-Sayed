@@ -1,19 +1,31 @@
 # Ahmed Sayed
 
-Software engineer and Odoo techno-functional developer at CDS Solutions. Cairo, Egypt.
+Software engineer and Odoo techno-functional developer. Cairo, Egypt.
 
-Most of my work is point of sale, integrations and moving companies to newer Odoo versions. It sits in private company repositories, so what you see here is side projects and things from college and ITI.
+I sit with the client, work out how their day runs, build it in Odoo, and stay with it after launch. Versions 14 to 19.
 
-Before CDS I was an Odoo developer at Sera Group, from December 2024 to March 2026.
+### CDS Solutions, March 2026 to today
 
-**Worth opening**
+- Developed a multi-branch restaurant platform on Odoo for branch, delivery app and mobile orders.
+- Built point of sale controls for staff permissions, discounts, refunds and shift closing.
+- Made point of sale orders survive cancellations and lost connections.
+- Connected Odoo to delivery platforms, online stores, couriers, mobile apps and factory systems.
+- Co-developed the link between Odoo and a food factory's production control system.
+- Built batch planning, traceability from raw material to delivery, and automatic label printing.
+- Helped migrate live companies and their custom modules to newer Odoo versions.
 
-- [hr_bio_attendance](https://github.com/Ahmeed-Sayed/hr_bio_attendance): an Odoo 19 module that reads fingerprint devices over an API and turns the punches into attendance records.
-- [Restaurant ERP](https://github.com/Ahmeed-Sayed/Restuarant-ERP-Odoo): meals, ingredients, orders and customer feedback in Odoo.
-- [OSV](https://github.com/Ahmeed-Sayed/INKuisitor-Machine-Learning-Model): Offline Signature Verification, my graduation project with a team in 2021. It tells a real signature from a forged one.
-- [Ma'AKOOL](https://github.com/Ahmeed-Sayed/MaAKOOL-Client-Frontend): a fast food web app in React and Django, our ITI graduation project in 2023.
-- [Shoubra Surfer](https://github.com/Ahmeed-Sayed/Shoubra-Surfer-game---Processing3-): a small runner game I made in college.
+### Sera Group, December 2024 to March 2026
 
-**What I use**: Odoo, Python, PostgreSQL, JavaScript (OWL), and Django or React when the job needs them.
+- Customised the point of sale with role permissions and receipt designs.
+- Built a multi-level HR penalties module.
+- Built SQL reports that join point of sale and stock.
+- Ran the Odoo servers and automated updates with GitHub Actions.
+- Connected Odoo to Google Sheets and the tax authority's e-receipt system.
+
+### Code
+
+The work above is in private company repositories. For something public, see [hr_bio_attendance](https://github.com/Ahmeed-Sayed/hr_bio_attendance), an Odoo 19 module that reads fingerprint devices over an API and turns the punches into attendance records.
+
+Python, JavaScript (OWL), PostgreSQL, QWeb, REST and XML-RPC. Before Odoo I worked with Django and React.
 
 [LinkedIn](https://www.linkedin.com/in/ahmeedsayed/) | [ahmeedsayed01@gmail.com](mailto:ahmeedsayed01@gmail.com)

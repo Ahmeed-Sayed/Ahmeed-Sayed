@@ -2,7 +2,7 @@
 
 Software engineer and Odoo techno-functional developer. Cairo, Egypt.
 
-I sit with the client, work out how their day runs, build it in Odoo, and stay with it after launch. Versions 14 to 19.
+I sit with the client, work out how their day runs, build it in Odoo, and stay with it after launch. Odoo 14+.
 
 ### CDS Solutions, March 2026 to today
 
